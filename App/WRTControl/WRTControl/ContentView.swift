@@ -6,6 +6,7 @@
 //
 
 import SwiftUI
+import WRTControlKit
 
 struct ContentView: View {
     var body: some View {

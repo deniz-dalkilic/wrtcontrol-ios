@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		229800B92F17BCB900D1B1C2 /* WRTControlKit in Frameworks */ = {isa = PBXBuildFile; productRef = 229800B82F17BCB900D1B1C2 /* WRTControlKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		229800A92F17BB8600D1B1C2 /* WRTControl.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WRTControl.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				229800B92F17BCB900D1B1C2 /* WRTControlKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = WRTControl;
 			packageProductDependencies = (
+				229800B82F17BCB900D1B1C2 /* WRTControlKit */,
 			);
 			productName = WRTControl;
 			productReference = 229800A92F17BB8600D1B1C2 /* WRTControl.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = 229800A02F17BB8600D1B1C2;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				229800B72F17BCB900D1B1C2 /* XCLocalSwiftPackageReference "../../Packages/WRTControlKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 229800AA2F17BB8600D1B1C2 /* Products */;
 			projectDirPath = "";
@@ -332,6 +341,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		229800B72F17BCB900D1B1C2 /* XCLocalSwiftPackageReference "../../Packages/WRTControlKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/WRTControlKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		229800B82F17BCB900D1B1C2 /* WRTControlKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = WRTControlKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 229800A12F17BB8600D1B1C2 /* Project object */;
 }
